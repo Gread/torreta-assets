@@ -3,6 +3,17 @@
 Public hosting for Torreta's Steam inventory images and authorized marketing
 media (Steam app **2998660**). Game source and player data are not included.
 
+## Gameplay clips — December 10, 2026
+
+[Open the gameplay clips](https://gread.github.io/torreta-assets/marketing/2026-12-10-clips/)
+or find them in the [Torreta press kit](https://www.torreta-game.com/en/press/#gameplay-clips).
+Sixteen vertical clips show one mechanic each in the current game: missiles
+against flyers, cloaked insects, runners and swarms, three boss cards, tower
+links, fusion, the factory, the cockpit, tower stats, the Strategy card and the
+in-game reports. The files are 1080×1920, 60 fps, H.264/AAC, with English
+narration and captions. The gallery has individual MP4 downloads and a checksum
+manifest.
+
 ## Instagram feature videos — October 29, 2026
 
 [Open the new Reels collection](https://gread.github.io/torreta-assets/marketing/2026-10-29/)

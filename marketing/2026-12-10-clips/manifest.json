@@ -1,0 +1,270 @@
+{
+  "title": "Torreta — Gameplay clips",
+  "approved": "2026-12-10",
+  "public_base_url": "https://gread.github.io/torreta-assets/marketing/2026-12-10-clips/",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "language": "en",
+  "files": [
+    {
+      "name": "torreta-gameplay-flyers.mp4",
+      "bytes": 7840579,
+      "sha256": "d05750485b6c701818438c013f59e21aecfb6ca5136ee1f35d725cbf2cb02f0e"
+    },
+    {
+      "name": "torreta-gameplay-flyers.jpg",
+      "bytes": 334112,
+      "sha256": "e0d63f8060164b6bba1010f5b1b768936f48e675d2bd98639766f0890e12204e"
+    },
+    {
+      "name": "torreta-gameplay-invisible-wave.mp4",
+      "bytes": 14683817,
+      "sha256": "090a76200f2b59b1351a1106b66df72492f106fc2bdad858bed52febcf7b5adf"
+    },
+    {
+      "name": "torreta-gameplay-invisible-wave.jpg",
+      "bytes": 415877,
+      "sha256": "8ad25460db9e288e9ac7725b78fe20b48496355f5843581372c542229d521ec8"
+    },
+    {
+      "name": "torreta-gameplay-runners.mp4",
+      "bytes": 17978004,
+      "sha256": "5ec76c4edd2fb58dd98847ff06e2efc022e9742f071bed5c9c05a83084b9e96f"
+    },
+    {
+      "name": "torreta-gameplay-runners.jpg",
+      "bytes": 367117,
+      "sha256": "072050e005faf9b6526a349fc195ec7cc361b76b4fa7a8eff70352d758798f19"
+    },
+    {
+      "name": "torreta-gameplay-swarm.mp4",
+      "bytes": 15721968,
+      "sha256": "2853bdc5705dde87fb84c523310ad82a8d884ad8d64f2a3e71ae4fbc4407f767"
+    },
+    {
+      "name": "torreta-gameplay-swarm.jpg",
+      "bytes": 373189,
+      "sha256": "35e1102aea0070f33631c0f6d381f6e94b31b87eda3453073c8bef90619c33ff"
+    },
+    {
+      "name": "torreta-gameplay-long-chain.mp4",
+      "bytes": 17984623,
+      "sha256": "9f561a3eca4833068c9da18dd84726bac821cc913b1fddfe0e9038de63c12f9b"
+    },
+    {
+      "name": "torreta-gameplay-long-chain.jpg",
+      "bytes": 154035,
+      "sha256": "74cfe97aee983f14baca7fcc9d5b2a495143006ebbb330a4ced1a6c62a5f58d3"
+    },
+    {
+      "name": "torreta-gameplay-epidemic.mp4",
+      "bytes": 30460816,
+      "sha256": "c7ae8091dc05a84741bab3c6d01a34f417b2d01857327044d843ae1d5f6652f3"
+    },
+    {
+      "name": "torreta-gameplay-epidemic.jpg",
+      "bytes": 193070,
+      "sha256": "cd2711eee5da60153fc4be561692841b4c2b369fac1d5da1bdbdc318e9132b55"
+    },
+    {
+      "name": "torreta-gameplay-giant-flyers.mp4",
+      "bytes": 17324260,
+      "sha256": "eec6853b2b5aa7d486758976f12b36a88eee0758d895fd5afbd318ff6f9b9cdd"
+    },
+    {
+      "name": "torreta-gameplay-giant-flyers.jpg",
+      "bytes": 400733,
+      "sha256": "0e4b93cd935b9cd1e503eef8697773285031069bd0a618bb447562d0d44ab5ad"
+    },
+    {
+      "name": "torreta-gameplay-deep-freeze.mp4",
+      "bytes": 25434502,
+      "sha256": "617f490dd57b3a956fc7c767f71cfd7b59454dc0738fe668a7531d49901b9a2b"
+    },
+    {
+      "name": "torreta-gameplay-deep-freeze.jpg",
+      "bytes": 414632,
+      "sha256": "b79a69c45bc0c605fb5b4a21bb0d2ac74f2dc8adbb22471edab37cc3856879e5"
+    },
+    {
+      "name": "torreta-gameplay-tower-links.mp4",
+      "bytes": 16616707,
+      "sha256": "ea9054e3fb6bc2708514c39856dc2f991f9efeefae6742715179699a1def5b05"
+    },
+    {
+      "name": "torreta-gameplay-tower-links.jpg",
+      "bytes": 199295,
+      "sha256": "09ee5907dc629b9c2e4b4d48f80a5885ed576f89f15f259190b392ce7b22c218"
+    },
+    {
+      "name": "torreta-gameplay-time-lapse.mp4",
+      "bytes": 18302819,
+      "sha256": "401602e791761f5511b1effecf4ebb9837226bddee5eb9426fb0a1db8dff66b3"
+    },
+    {
+      "name": "torreta-gameplay-time-lapse.jpg",
+      "bytes": 335906,
+      "sha256": "03cce7e324c3d9aad68505bf0838f6575fcef5d36d8008d1be4f7ddb7cdbc08e"
+    },
+    {
+      "name": "torreta-gameplay-factory.mp4",
+      "bytes": 25297653,
+      "sha256": "138fbbdc8f657fc91977c9d2145b49d1c16e6f7022b4f1cbf9ffd9bdca24360e"
+    },
+    {
+      "name": "torreta-gameplay-factory.jpg",
+      "bytes": 293200,
+      "sha256": "3a7c3a7b1eeb09028dd1b50a1b421e7e3bfe06439463b8513691978c196195ef"
+    },
+    {
+      "name": "torreta-gameplay-cockpit.mp4",
+      "bytes": 25870290,
+      "sha256": "ac453d33a5043b645aec7b1b1566ab9e891b1240fd0f92115e103edbea502f32"
+    },
+    {
+      "name": "torreta-gameplay-cockpit.jpg",
+      "bytes": 147084,
+      "sha256": "d87089525f28ea7095bf00c2af8dacfabfc780077933907eeb9ea693be3dc388"
+    },
+    {
+      "name": "torreta-gameplay-tower-stats.mp4",
+      "bytes": 24225884,
+      "sha256": "52759e93a8830c0e959a5525362171d5e8b0f181469aef82351825d84194187a"
+    },
+    {
+      "name": "torreta-gameplay-tower-stats.jpg",
+      "bytes": 168947,
+      "sha256": "edafb899641e2835453483f67c3da3c827d2946b34747eea19e7a8cf4abe9f07"
+    },
+    {
+      "name": "torreta-gameplay-fusion.mp4",
+      "bytes": 11513094,
+      "sha256": "e4ef4bd3a518bcd5e8124c7d02999c5cef991cd46581bc85490d85754e31e97a"
+    },
+    {
+      "name": "torreta-gameplay-fusion.jpg",
+      "bytes": 385922,
+      "sha256": "ad9c013f73d578551bc92b8b65427ebe1062dd2e534c35068582368c76283756"
+    },
+    {
+      "name": "torreta-gameplay-strategy-card.mp4",
+      "bytes": 16289855,
+      "sha256": "1ddb07d312f0d616456bd6a8312f71153088e936da7cdf2eacf437555682aba6"
+    },
+    {
+      "name": "torreta-gameplay-strategy-card.jpg",
+      "bytes": 482104,
+      "sha256": "b32037ee59d4f44e3011ce42ff83bf444c63f2b934b13eff71af9130ef02746f"
+    },
+    {
+      "name": "torreta-gameplay-stats-and-reports.mp4",
+      "bytes": 27413131,
+      "sha256": "374d6adad4e0dbd5a8678fccc2d20dfe5d4356424acecf6543c737ab46005b53"
+    },
+    {
+      "name": "torreta-gameplay-stats-and-reports.jpg",
+      "bytes": 407064,
+      "sha256": "03889833b2b1554022c5d227e02902e9d414a8621c1fae867ab1f4169557dccb"
+    }
+  ],
+  "videos": [
+    {
+      "file": "torreta-gameplay-flyers",
+      "title": "Missiles against flyers",
+      "seconds": 19.6,
+      "sha256": "d05750485b6c701818438c013f59e21aecfb6ca5136ee1f35d725cbf2cb02f0e"
+    },
+    {
+      "file": "torreta-gameplay-invisible-wave",
+      "title": "The invisible wave",
+      "seconds": 21.6,
+      "sha256": "090a76200f2b59b1351a1106b66df72492f106fc2bdad858bed52febcf7b5adf"
+    },
+    {
+      "file": "torreta-gameplay-runners",
+      "title": "Runners",
+      "seconds": 21.6,
+      "sha256": "5ec76c4edd2fb58dd98847ff06e2efc022e9742f071bed5c9c05a83084b9e96f"
+    },
+    {
+      "file": "torreta-gameplay-swarm",
+      "title": "Swarm",
+      "seconds": 22.6,
+      "sha256": "2853bdc5705dde87fb84c523310ad82a8d884ad8d64f2a3e71ae4fbc4407f767"
+    },
+    {
+      "file": "torreta-gameplay-long-chain",
+      "title": "Boss card: Long Chain",
+      "seconds": 28.6,
+      "sha256": "9f561a3eca4833068c9da18dd84726bac821cc913b1fddfe0e9038de63c12f9b"
+    },
+    {
+      "file": "torreta-gameplay-epidemic",
+      "title": "Boss card: Epidemic",
+      "seconds": 40.9,
+      "sha256": "c7ae8091dc05a84741bab3c6d01a34f417b2d01857327044d843ae1d5f6652f3"
+    },
+    {
+      "file": "torreta-gameplay-giant-flyers",
+      "title": "Giant flyers",
+      "seconds": 25.6,
+      "sha256": "eec6853b2b5aa7d486758976f12b36a88eee0758d895fd5afbd318ff6f9b9cdd"
+    },
+    {
+      "file": "torreta-gameplay-deep-freeze",
+      "title": "Boss card: Deep Freeze",
+      "seconds": 29.9,
+      "sha256": "617f490dd57b3a956fc7c767f71cfd7b59454dc0738fe668a7531d49901b9a2b"
+    },
+    {
+      "file": "torreta-gameplay-tower-links",
+      "title": "Tower links",
+      "seconds": 20.6,
+      "sha256": "ea9054e3fb6bc2708514c39856dc2f991f9efeefae6742715179699a1def5b05"
+    },
+    {
+      "file": "torreta-gameplay-time-lapse",
+      "title": "One run in time-lapse",
+      "seconds": 28.4,
+      "sha256": "401602e791761f5511b1effecf4ebb9837226bddee5eb9426fb0a1db8dff66b3"
+    },
+    {
+      "file": "torreta-gameplay-factory",
+      "title": "The factory",
+      "seconds": 24.6,
+      "sha256": "138fbbdc8f657fc91977c9d2145b49d1c16e6f7022b4f1cbf9ffd9bdca24360e"
+    },
+    {
+      "file": "torreta-gameplay-cockpit",
+      "title": "The cockpit",
+      "seconds": 23.6,
+      "sha256": "ac453d33a5043b645aec7b1b1566ab9e891b1240fd0f92115e103edbea502f32"
+    },
+    {
+      "file": "torreta-gameplay-tower-stats",
+      "title": "Tower stats",
+      "seconds": 36.7,
+      "sha256": "52759e93a8830c0e959a5525362171d5e8b0f181469aef82351825d84194187a"
+    },
+    {
+      "file": "torreta-gameplay-fusion",
+      "title": "Fusion",
+      "seconds": 22.6,
+      "sha256": "e4ef4bd3a518bcd5e8124c7d02999c5cef991cd46581bc85490d85754e31e97a"
+    },
+    {
+      "file": "torreta-gameplay-strategy-card",
+      "title": "The Strategy card",
+      "seconds": 38.0,
+      "sha256": "1ddb07d312f0d616456bd6a8312f71153088e936da7cdf2eacf437555682aba6"
+    },
+    {
+      "file": "torreta-gameplay-stats-and-reports",
+      "title": "Stats and reports",
+      "seconds": 40.6,
+      "sha256": "374d6adad4e0dbd5a8678fccc2d20dfe5d4356424acecf6543c737ab46005b53"
+    }
+  ],
+  "source": "Native gameplay replayed from recorded runs on staged mazes; stock towers, cards, insects, game sounds and music. English narration and captions."
+}
