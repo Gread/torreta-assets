@@ -148,14 +148,54 @@
       "sha256": "ad9c013f73d578551bc92b8b65427ebe1062dd2e534c35068582368c76283756"
     },
     {
+      "name": "torreta-gameplay-radar.mp4",
+      "bytes": 20036498,
+      "sha256": "da06157e45f896a79883f83f271c04706a23e3409d27bdf8da5363c61f372c7e"
+    },
+    {
+      "name": "torreta-gameplay-radar.jpg",
+      "bytes": 412533,
+      "sha256": "d08fde1e3b0d2b7d51edbd87161cf2d935c721b4a0b6de13ad065cb497162128"
+    },
+    {
+      "name": "torreta-gameplay-barrack.mp4",
+      "bytes": 14252154,
+      "sha256": "5baf59155dc02b0103dd99f1f86fb355b75b875d1a47fa288400b0b32645f404"
+    },
+    {
+      "name": "torreta-gameplay-barrack.jpg",
+      "bytes": 626420,
+      "sha256": "6ecd47ec96ad57e2efd3b8b87e3a88760da159f0bdf5dcbb4784527c27b6dac8"
+    },
+    {
       "name": "torreta-gameplay-strategy-card.mp4",
-      "bytes": 16289855,
-      "sha256": "1ddb07d312f0d616456bd6a8312f71153088e936da7cdf2eacf437555682aba6"
+      "bytes": 16575428,
+      "sha256": "1ed3d76f7d8d2210f310623f5f453145db197b6fcca2af263664c1e38b1de1ee"
     },
     {
       "name": "torreta-gameplay-strategy-card.jpg",
-      "bytes": 482104,
-      "sha256": "b32037ee59d4f44e3011ce42ff83bf444c63f2b934b13eff71af9130ef02746f"
+      "bytes": 142564,
+      "sha256": "ce75bb0cb929631496ea195b0d7f7f32034d9707d5381480b1c1df58b062e31c"
+    },
+    {
+      "name": "torreta-gameplay-mech-hangar.mp4",
+      "bytes": 28360399,
+      "sha256": "d8bfad3224cef8fb5a3d4059c6c93f5b5ccd331fb4bc80eadff3e98cddda0b39"
+    },
+    {
+      "name": "torreta-gameplay-mech-hangar.jpg",
+      "bytes": 494488,
+      "sha256": "ed5f4ad124c2a62ad665317516d95473ca02cd62360ad37c2c7df450af9ab31f"
+    },
+    {
+      "name": "torreta-gameplay-co-op.mp4",
+      "bytes": 28685348,
+      "sha256": "e396a6adaf25175b176160b918ce72027d6c3071b243211a873f6259d4702f0d"
+    },
+    {
+      "name": "torreta-gameplay-co-op.jpg",
+      "bytes": 334697,
+      "sha256": "d66714fd43ed8de3d5c942536c2c7450049b6146626266205a91b8c290ae7e7d"
     },
     {
       "name": "torreta-gameplay-stats-and-reports.mp4",
@@ -166,6 +206,16 @@
       "name": "torreta-gameplay-stats-and-reports.jpg",
       "bytes": 407064,
       "sha256": "03889833b2b1554022c5d227e02902e9d414a8621c1fae867ab1f4169557dccb"
+    },
+    {
+      "name": "torreta-gameplay-worm.mp4",
+      "bytes": 27808369,
+      "sha256": "ccdba2abca02e75988c09eb72fbee69de2fe01d64feb9b73df7108b6a5f2d866"
+    },
+    {
+      "name": "torreta-gameplay-worm.jpg",
+      "bytes": 585477,
+      "sha256": "8d17d0e5583664207699ebd89da6bbe85885e172171bed01997a53108fc665a4"
     }
   ],
   "videos": [
@@ -254,17 +304,47 @@
       "sha256": "e4ef4bd3a518bcd5e8124c7d02999c5cef991cd46581bc85490d85754e31e97a"
     },
     {
+      "file": "torreta-gameplay-radar",
+      "title": "The radar",
+      "seconds": 42.2,
+      "sha256": "da06157e45f896a79883f83f271c04706a23e3409d27bdf8da5363c61f372c7e"
+    },
+    {
+      "file": "torreta-gameplay-barrack",
+      "title": "PvP: the Barrack",
+      "seconds": 28.6,
+      "sha256": "5baf59155dc02b0103dd99f1f86fb355b75b875d1a47fa288400b0b32645f404"
+    },
+    {
       "file": "torreta-gameplay-strategy-card",
       "title": "The Strategy card",
-      "seconds": 38.0,
-      "sha256": "1ddb07d312f0d616456bd6a8312f71153088e936da7cdf2eacf437555682aba6"
+      "seconds": 50.0,
+      "sha256": "1ed3d76f7d8d2210f310623f5f453145db197b6fcca2af263664c1e38b1de1ee"
+    },
+    {
+      "file": "torreta-gameplay-mech-hangar",
+      "title": "The Mech Hangar",
+      "seconds": 34.9,
+      "sha256": "d8bfad3224cef8fb5a3d4059c6c93f5b5ccd331fb4bc80eadff3e98cddda0b39"
+    },
+    {
+      "file": "torreta-gameplay-co-op",
+      "title": "Co-op",
+      "seconds": 33.6,
+      "sha256": "e396a6adaf25175b176160b918ce72027d6c3071b243211a873f6259d4702f0d"
     },
     {
       "file": "torreta-gameplay-stats-and-reports",
       "title": "Stats and reports",
       "seconds": 40.6,
       "sha256": "374d6adad4e0dbd5a8678fccc2d20dfe5d4356424acecf6543c737ab46005b53"
+    },
+    {
+      "file": "torreta-gameplay-worm",
+      "title": "The worm",
+      "seconds": 38.3,
+      "sha256": "ccdba2abca02e75988c09eb72fbee69de2fe01d64feb9b73df7108b6a5f2d866"
     }
   ],
-  "source": "Native gameplay replayed from recorded runs on staged mazes; stock towers, cards, insects, game sounds and music. English narration and captions."
+  "source": "Native gameplay replayed from recorded runs on staged mazes; stock towers, cards, insects, game sounds and music. Co-op and PvP clips show two devices of one match filmed one after the other. English narration and captions."
 }
