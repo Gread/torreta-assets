@@ -1,6 +1,6 @@
 {
   "title": "Torreta — Gameplay clips",
-  "approved": "2026-12-10",
+  "approved": "2026-12-12",
   "public_base_url": "https://gread.github.io/torreta-assets/marketing/2026-12-10-clips/",
   "width": 1080,
   "height": 1920,
@@ -216,6 +216,26 @@
       "name": "torreta-gameplay-worm.jpg",
       "bytes": 585477,
       "sha256": "8d17d0e5583664207699ebd89da6bbe85885e172171bed01997a53108fc665a4"
+    },
+    {
+      "name": "torreta-gameplay-story.mp4",
+      "bytes": 50201522,
+      "sha256": "67213d47802006e684dbde832e9365ffa886c7cf2d22e75bfd154db91a36b9f4"
+    },
+    {
+      "name": "torreta-gameplay-story.jpg",
+      "bytes": 645190,
+      "sha256": "948fb4d8a0dbdff2cbe9e7c9ba53452201fcc6cc47c0016b490e24a0251fd2fc"
+    },
+    {
+      "name": "torreta-gameplay-multiplayer.mp4",
+      "bytes": 32024113,
+      "sha256": "ce45131c4aee1df0c6856ef1cc4953b8b60284396de04df397cd66f49d189568"
+    },
+    {
+      "name": "torreta-gameplay-multiplayer.jpg",
+      "bytes": 705341,
+      "sha256": "ced0eed1ccfe95aa21b74931b750dd6c6537359e251b0501bb395ad04f808969"
     }
   ],
   "videos": [
@@ -344,7 +364,19 @@
       "title": "The worm",
       "seconds": 38.3,
       "sha256": "ccdba2abca02e75988c09eb72fbee69de2fe01d64feb9b73df7108b6a5f2d866"
+    },
+    {
+      "file": "torreta-gameplay-story",
+      "title": "From a single tower",
+      "seconds": 65.4,
+      "sha256": "67213d47802006e684dbde832e9365ffa886c7cf2d22e75bfd154db91a36b9f4"
+    },
+    {
+      "file": "torreta-gameplay-multiplayer",
+      "title": "Multiplayer",
+      "seconds": 56.1,
+      "sha256": "ce45131c4aee1df0c6856ef1cc4953b8b60284396de04df397cd66f49d189568"
     }
   ],
-  "source": "Native gameplay replayed from recorded runs on staged mazes; stock towers, cards, insects, game sounds and music. Co-op and PvP clips show two devices of one match filmed one after the other. English narration and captions."
+  "source": "Native gameplay replayed from recorded runs on staged mazes; stock towers, cards, insects, game sounds and music. Co-op and PvP clips show two devices of one match filmed one after the other; the voice-chat lines in the multiplayer clip are staged. English narration and captions."
 }
