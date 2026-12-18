@@ -1,6 +1,6 @@
 {
   "title": "Torreta — Gameplay clips",
-  "approved": "2026-12-12",
+  "approved": "2026-12-18",
   "public_base_url": "https://gread.github.io/torreta-assets/marketing/2026-12-10-clips/",
   "width": 1080,
   "height": 1920,
@@ -236,6 +236,16 @@
       "name": "torreta-gameplay-multiplayer.jpg",
       "bytes": 705341,
       "sha256": "ced0eed1ccfe95aa21b74931b750dd6c6537359e251b0501bb395ad04f808969"
+    },
+    {
+      "name": "torreta-gameplay-developer.mp4",
+      "bytes": 26686188,
+      "sha256": "cb37f7fa17e0d51ca0d8b6e4aeabaed280e69f1b2ed339a5a3787facbdd71b2e"
+    },
+    {
+      "name": "torreta-gameplay-developer.jpg",
+      "bytes": 399280,
+      "sha256": "8b4934c906a6d998f43167cc58fa193c0a3300a5942707e453e2a25360d7ed80"
     }
   ],
   "videos": [
@@ -376,7 +386,13 @@
       "title": "Multiplayer",
       "seconds": 56.1,
       "sha256": "ce45131c4aee1df0c6856ef1cc4953b8b60284396de04df397cd66f49d189568"
+    },
+    {
+      "file": "torreta-gameplay-developer",
+      "title": "A word from the developer",
+      "seconds": 35.4,
+      "sha256": "cb37f7fa17e0d51ca0d8b6e4aeabaed280e69f1b2ed339a5a3787facbdd71b2e"
     }
   ],
-  "source": "Native gameplay replayed from recorded runs on staged mazes; stock towers, cards, insects, game sounds and music. Co-op and PvP clips show two devices of one match filmed one after the other; the voice-chat lines in the multiplayer clip are staged. English narration and captions."
+  "source": "Native gameplay replayed from recorded runs on staged mazes; stock towers, cards, insects, game sounds and music. Co-op and PvP clips show two devices of one match filmed one after the other; the voice-chat lines in the multiplayer clip are staged. The developer's message also shows three sample mods that ship with the game, filmed in scenes staged for the camera. English narration and captions."
 }
